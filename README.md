@@ -1,10 +1,10 @@
-# Fell · BongoCat
+# BongoFell
 
-FellNative4 是以《In Falsus》角色 Fell 为主题的非官方个人桌宠模型。这里保存可导入的成品，供私人版本管理。原作角色、游戏音效等权利归相应权利人所有。请勿将仓库视为公开分发许可。参见 [lowiro 二次创作指南](https://infalsus.lowiro.com/ja-jp/derivative-guidelines)。
+BongoFell 是以《In Falsus》角色 Fell 为主题的非官方个人桌宠模型。这里保存可导入的成品，供私人版本管理。原作角色、游戏音效等权利归相应权利人所有。请勿将仓库视为公开分发许可。参见 [lowiro 二次创作指南](https://infalsus.lowiro.com/ja-jp/derivative-guidelines)。
 
 ## 导入
 
-将完整的 **FellNative4** 文件夹拖入 BongoCat 的「偏好设置 → 模型」，选用标准模式。保留 config.json 的行内注释，宿主从中读取动作名。无需启动辅助程序。已在 Windows BongoCat 1.14.0 验证。
+将完整的 **BongoFell** 文件夹拖入 BongoCat 的「偏好设置 → 模型」，选用标准模式。保留 config.json 的行内注释，宿主从中读取动作名。无需启动辅助程序。已在 Windows BongoCat 1.14.0 验证。
 
 - 10 种颜色各有常亮、细粒子、大三角三种状态。另有自我解离、自惭形秽、杀意翻涌、情绪危机和他城，共 35 个持续表情。**他城含快速变色，光敏感者请避开并关闭随机表情。**
 - 抬手·保持可以再次点击复位。歪头、点头和侧头自动收尾。Idle 偶尔睁眼，颈束动画由呼吸和物理参数驱动。
@@ -13,4 +13,4 @@ FellNative4 是以《In Falsus》角色 Fell 为主题的非官方个人桌宠�
 
 ## 版本
 
-首个归档标签为 `v1.0.0`，对应定稿 FellNative4，含 113 个模型文件。后续修改模型请更新 CHANGELOG.md，并在验证导入后创建新标签。
+首个正式版本为 **BongoFell v1.0.0**，含 113 个模型文件。下载时请选择 `BongoFell-v1.0.0` 标签。原 `v1.0.0` 标签保留为更名前的内部归档。
