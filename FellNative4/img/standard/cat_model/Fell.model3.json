@@ -1,0 +1,208 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "Fell.moc3",
+    "Textures": [
+      "Fell0.png"
+    ],
+    "DisplayInfo": "Fell.cdi3.json",
+    "Physics": "Fell.physics3.json",
+    "Expressions": [
+      {
+        "Name": "粉色",
+        "File": "Face00.exp3.json"
+      },
+      {
+        "Name": "红色",
+        "File": "Face01.exp3.json"
+      },
+      {
+        "Name": "橙色",
+        "File": "Face02.exp3.json"
+      },
+      {
+        "Name": "土黄",
+        "File": "Face03.exp3.json"
+      },
+      {
+        "Name": "黄色",
+        "File": "Face04.exp3.json"
+      },
+      {
+        "Name": "翠绿",
+        "File": "Face05.exp3.json"
+      },
+      {
+        "Name": "浅绿",
+        "File": "Face06.exp3.json"
+      },
+      {
+        "Name": "浅蓝",
+        "File": "Face07.exp3.json"
+      },
+      {
+        "Name": "蓝色",
+        "File": "Face08.exp3.json"
+      },
+      {
+        "Name": "紫色",
+        "File": "Face09.exp3.json"
+      },
+      {
+        "Name": "自我解离",
+        "File": "Face10.exp3.json"
+      },
+      {
+        "Name": "自惭形秽",
+        "File": "Face11.exp3.json"
+      },
+      {
+        "Name": "杀意翻涌",
+        "File": "Face12.exp3.json"
+      },
+      {
+        "Name": "粉色 · 大三角",
+        "File": "Face13.exp3.json"
+      },
+      {
+        "Name": "红色 · 大三角",
+        "File": "Face14.exp3.json"
+      },
+      {
+        "Name": "橙色 · 大三角",
+        "File": "Face15.exp3.json"
+      },
+      {
+        "Name": "土黄 · 大三角",
+        "File": "Face16.exp3.json"
+      },
+      {
+        "Name": "黄色 · 大三角",
+        "File": "Face17.exp3.json"
+      },
+      {
+        "Name": "翠绿 · 大三角",
+        "File": "Face18.exp3.json"
+      },
+      {
+        "Name": "浅绿 · 大三角",
+        "File": "Face19.exp3.json"
+      },
+      {
+        "Name": "浅蓝 · 大三角",
+        "File": "Face20.exp3.json"
+      },
+      {
+        "Name": "蓝色 · 大三角",
+        "File": "Face21.exp3.json"
+      },
+      {
+        "Name": "紫色 · 大三角",
+        "File": "Face22.exp3.json"
+      },
+      {
+        "Name": "粉色 · 细粒子",
+        "File": "Face23.exp3.json"
+      },
+      {
+        "Name": "红色 · 细粒子",
+        "File": "Face24.exp3.json"
+      },
+      {
+        "Name": "橙色 · 细粒子",
+        "File": "Face25.exp3.json"
+      },
+      {
+        "Name": "土黄 · 细粒子",
+        "File": "Face26.exp3.json"
+      },
+      {
+        "Name": "黄色 · 细粒子",
+        "File": "Face27.exp3.json"
+      },
+      {
+        "Name": "翠绿 · 细粒子",
+        "File": "Face28.exp3.json"
+      },
+      {
+        "Name": "浅绿 · 细粒子",
+        "File": "Face29.exp3.json"
+      },
+      {
+        "Name": "浅蓝 · 细粒子",
+        "File": "Face30.exp3.json"
+      },
+      {
+        "Name": "蓝色 · 细粒子",
+        "File": "Face31.exp3.json"
+      },
+      {
+        "Name": "紫色 · 细粒子",
+        "File": "Face32.exp3.json"
+      },
+      {
+        "Name": "他城",
+        "File": "Face33.exp3.json"
+      },
+      {
+        "Name": "情绪危机",
+        "File": "Face34.exp3.json"
+      }
+    ],
+    "Motions": {
+      "CAT_motion": [
+        {
+          "File": "Lift.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "Tilt.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "Nod.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "Lean.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "LieSilent1.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "LieSilent2.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "LieSound1.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0,
+          "Sound": "Lie.wav"
+        },
+        {
+          "File": "LieSound2.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0,
+          "Sound": "Lie.wav"
+        }
+      ],
+      "Idle": [
+        {
+          "File": "Breathe.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [],
+  "HitAreas": []
+}

@@ -1,0 +1,288 @@
+{
+  "Version": 3,
+  "Parameters": [
+    {
+      "Id": "ParamMouseX",
+      "GroupId": "",
+      "Name": "ParamMouseX"
+    },
+    {
+      "Id": "ParamMouseY",
+      "GroupId": "",
+      "Name": "ParamMouseY"
+    },
+    {
+      "Id": "ParamAngleZ",
+      "GroupId": "",
+      "Name": "ParamAngleZ"
+    },
+    {
+      "Id": "ParamAngleX",
+      "GroupId": "",
+      "Name": "ParamAngleX"
+    },
+    {
+      "Id": "ParamAngleY",
+      "GroupId": "",
+      "Name": "ParamAngleY"
+    },
+    {
+      "Id": "ParamBreath",
+      "GroupId": "",
+      "Name": "ParamBreath"
+    },
+    {
+      "Id": "ParamSlope",
+      "GroupId": "",
+      "Name": "ParamSlope"
+    },
+    {
+      "Id": "ParamDrift",
+      "GroupId": "",
+      "Name": "ParamDrift"
+    },
+    {
+      "Id": "CatParamLeftHandDown",
+      "GroupId": "",
+      "Name": "CatParamLeftHandDown"
+    },
+    {
+      "Id": "CatParamRightHandDown",
+      "GroupId": "",
+      "Name": "CatParamRightHandDown"
+    },
+    {
+      "Id": "ParamMouseLeftDown",
+      "GroupId": "",
+      "Name": "ParamMouseLeftDown"
+    },
+    {
+      "Id": "ParamMouseRightDown",
+      "GroupId": "",
+      "Name": "ParamMouseRightDown"
+    },
+    {
+      "Id": "FellLift",
+      "GroupId": "",
+      "Name": "FellLift"
+    },
+    {
+      "Id": "FellLie",
+      "GroupId": "",
+      "Name": "FellLie"
+    },
+    {
+      "Id": "FellGlance",
+      "GroupId": "",
+      "Name": "FellGlance"
+    },
+    {
+      "Id": "Fell_love",
+      "GroupId": "",
+      "Name": "Fell_love"
+    },
+    {
+      "Id": "Fell_anger",
+      "GroupId": "",
+      "Name": "Fell_anger"
+    },
+    {
+      "Id": "Fell_confidence",
+      "GroupId": "",
+      "Name": "Fell_confidence"
+    },
+    {
+      "Id": "Fell_worry",
+      "GroupId": "",
+      "Name": "Fell_worry"
+    },
+    {
+      "Id": "Fell_joy",
+      "GroupId": "",
+      "Name": "Fell_joy"
+    },
+    {
+      "Id": "Fell_fear",
+      "GroupId": "",
+      "Name": "Fell_fear"
+    },
+    {
+      "Id": "Fell_doubt",
+      "GroupId": "",
+      "Name": "Fell_doubt"
+    },
+    {
+      "Id": "Fell_tired",
+      "GroupId": "",
+      "Name": "Fell_tired"
+    },
+    {
+      "Id": "Fell_blue",
+      "GroupId": "",
+      "Name": "Fell_blue"
+    },
+    {
+      "Id": "Fell_jealousy",
+      "GroupId": "",
+      "Name": "Fell_jealousy"
+    },
+    {
+      "Id": "Fell_dissociate",
+      "GroupId": "",
+      "Name": "Fell_dissociate"
+    },
+    {
+      "Id": "Fell_hate",
+      "GroupId": "",
+      "Name": "Fell_hate"
+    },
+    {
+      "Id": "Fell_malice",
+      "GroupId": "",
+      "Name": "Fell_malice"
+    },
+    {
+      "Id": "Fell_city",
+      "GroupId": "",
+      "Name": "Fell_city"
+    },
+    {
+      "Id": "Fell_crisis",
+      "GroupId": "",
+      "Name": "Fell_crisis"
+    },
+    {
+      "Id": "FellLieTime",
+      "GroupId": "",
+      "Name": "FellLieTime"
+    },
+    {
+      "Id": "Dust_love",
+      "GroupId": "",
+      "Name": "Dust_love"
+    },
+    {
+      "Id": "Facet_love",
+      "GroupId": "",
+      "Name": "Facet_love"
+    },
+    {
+      "Id": "Dust_anger",
+      "GroupId": "",
+      "Name": "Dust_anger"
+    },
+    {
+      "Id": "Facet_anger",
+      "GroupId": "",
+      "Name": "Facet_anger"
+    },
+    {
+      "Id": "Dust_confidence",
+      "GroupId": "",
+      "Name": "Dust_confidence"
+    },
+    {
+      "Id": "Facet_confidence",
+      "GroupId": "",
+      "Name": "Facet_confidence"
+    },
+    {
+      "Id": "Dust_worry",
+      "GroupId": "",
+      "Name": "Dust_worry"
+    },
+    {
+      "Id": "Facet_worry",
+      "GroupId": "",
+      "Name": "Facet_worry"
+    },
+    {
+      "Id": "Dust_joy",
+      "GroupId": "",
+      "Name": "Dust_joy"
+    },
+    {
+      "Id": "Facet_joy",
+      "GroupId": "",
+      "Name": "Facet_joy"
+    },
+    {
+      "Id": "Dust_fear",
+      "GroupId": "",
+      "Name": "Dust_fear"
+    },
+    {
+      "Id": "Facet_fear",
+      "GroupId": "",
+      "Name": "Facet_fear"
+    },
+    {
+      "Id": "Dust_doubt",
+      "GroupId": "",
+      "Name": "Dust_doubt"
+    },
+    {
+      "Id": "Facet_doubt",
+      "GroupId": "",
+      "Name": "Facet_doubt"
+    },
+    {
+      "Id": "Dust_tired",
+      "GroupId": "",
+      "Name": "Dust_tired"
+    },
+    {
+      "Id": "Facet_tired",
+      "GroupId": "",
+      "Name": "Facet_tired"
+    },
+    {
+      "Id": "Dust_blue",
+      "GroupId": "",
+      "Name": "Dust_blue"
+    },
+    {
+      "Id": "Facet_blue",
+      "GroupId": "",
+      "Name": "Facet_blue"
+    },
+    {
+      "Id": "Dust_jealousy",
+      "GroupId": "",
+      "Name": "Dust_jealousy"
+    },
+    {
+      "Id": "Facet_jealousy",
+      "GroupId": "",
+      "Name": "Facet_jealousy"
+    },
+    {
+      "Id": "Burst_crisis",
+      "GroupId": "",
+      "Name": "Burst_crisis"
+    }
+  ],
+  "ParameterGroups": [],
+  "Parts": [
+    {
+      "Id": "Portrait",
+      "Name": "Portrait"
+    },
+    {
+      "Id": "Clothes",
+      "Name": "Clothes"
+    },
+    {
+      "Id": "Hands",
+      "Name": "Hands"
+    },
+    {
+      "Id": "Desk",
+      "Name": "Desk"
+    },
+    {
+      "Id": "Emotion",
+      "Name": "Emotion"
+    }
+  ]
+}

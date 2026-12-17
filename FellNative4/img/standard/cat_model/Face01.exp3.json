@@ -1,0 +1,187 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0.24,
+  "FadeOutTime": 0.23,
+  "Parameters": [
+    {
+      "Id": "Fell_love",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_anger",
+      "Value": 1,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_confidence",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_worry",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_joy",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_fear",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_doubt",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_tired",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_blue",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_jealousy",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_dissociate",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_hate",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_malice",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_city",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Fell_crisis",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Dust_love",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Facet_love",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Dust_anger",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Facet_anger",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Dust_confidence",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Facet_confidence",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Dust_worry",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Facet_worry",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Dust_joy",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Facet_joy",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Dust_fear",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Facet_fear",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Dust_doubt",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Facet_doubt",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Dust_tired",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Facet_tired",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Dust_blue",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Facet_blue",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Dust_jealousy",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Facet_jealousy",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "Burst_crisis",
+      "Value": 0,
+      "Blend": "Overwrite"
+    }
+  ]
+}
