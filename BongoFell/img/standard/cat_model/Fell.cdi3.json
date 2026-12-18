@@ -157,9 +157,19 @@
       "Name": "FellLieTime"
     },
     {
+      "Id": "ParamTangent",
+      "GroupId": "",
+      "Name": "ParamTangent"
+    },
+    {
       "Id": "Dust_love",
       "GroupId": "",
       "Name": "Dust_love"
+    },
+    {
+      "Id": "Trail_Dust_love",
+      "GroupId": "",
+      "Name": "Trail_Dust_love"
     },
     {
       "Id": "Facet_love",
@@ -167,9 +177,19 @@
       "Name": "Facet_love"
     },
     {
+      "Id": "Trail_Facet_love",
+      "GroupId": "",
+      "Name": "Trail_Facet_love"
+    },
+    {
       "Id": "Dust_anger",
       "GroupId": "",
       "Name": "Dust_anger"
+    },
+    {
+      "Id": "Trail_Dust_anger",
+      "GroupId": "",
+      "Name": "Trail_Dust_anger"
     },
     {
       "Id": "Facet_anger",
@@ -177,9 +197,19 @@
       "Name": "Facet_anger"
     },
     {
+      "Id": "Trail_Facet_anger",
+      "GroupId": "",
+      "Name": "Trail_Facet_anger"
+    },
+    {
       "Id": "Dust_confidence",
       "GroupId": "",
       "Name": "Dust_confidence"
+    },
+    {
+      "Id": "Trail_Dust_confidence",
+      "GroupId": "",
+      "Name": "Trail_Dust_confidence"
     },
     {
       "Id": "Facet_confidence",
@@ -187,9 +217,19 @@
       "Name": "Facet_confidence"
     },
     {
+      "Id": "Trail_Facet_confidence",
+      "GroupId": "",
+      "Name": "Trail_Facet_confidence"
+    },
+    {
       "Id": "Dust_worry",
       "GroupId": "",
       "Name": "Dust_worry"
+    },
+    {
+      "Id": "Trail_Dust_worry",
+      "GroupId": "",
+      "Name": "Trail_Dust_worry"
     },
     {
       "Id": "Facet_worry",
@@ -197,9 +237,19 @@
       "Name": "Facet_worry"
     },
     {
+      "Id": "Trail_Facet_worry",
+      "GroupId": "",
+      "Name": "Trail_Facet_worry"
+    },
+    {
       "Id": "Dust_joy",
       "GroupId": "",
       "Name": "Dust_joy"
+    },
+    {
+      "Id": "Trail_Dust_joy",
+      "GroupId": "",
+      "Name": "Trail_Dust_joy"
     },
     {
       "Id": "Facet_joy",
@@ -207,9 +257,19 @@
       "Name": "Facet_joy"
     },
     {
+      "Id": "Trail_Facet_joy",
+      "GroupId": "",
+      "Name": "Trail_Facet_joy"
+    },
+    {
       "Id": "Dust_fear",
       "GroupId": "",
       "Name": "Dust_fear"
+    },
+    {
+      "Id": "Trail_Dust_fear",
+      "GroupId": "",
+      "Name": "Trail_Dust_fear"
     },
     {
       "Id": "Facet_fear",
@@ -217,9 +277,19 @@
       "Name": "Facet_fear"
     },
     {
+      "Id": "Trail_Facet_fear",
+      "GroupId": "",
+      "Name": "Trail_Facet_fear"
+    },
+    {
       "Id": "Dust_doubt",
       "GroupId": "",
       "Name": "Dust_doubt"
+    },
+    {
+      "Id": "Trail_Dust_doubt",
+      "GroupId": "",
+      "Name": "Trail_Dust_doubt"
     },
     {
       "Id": "Facet_doubt",
@@ -227,9 +297,19 @@
       "Name": "Facet_doubt"
     },
     {
+      "Id": "Trail_Facet_doubt",
+      "GroupId": "",
+      "Name": "Trail_Facet_doubt"
+    },
+    {
       "Id": "Dust_tired",
       "GroupId": "",
       "Name": "Dust_tired"
+    },
+    {
+      "Id": "Trail_Dust_tired",
+      "GroupId": "",
+      "Name": "Trail_Dust_tired"
     },
     {
       "Id": "Facet_tired",
@@ -237,9 +317,19 @@
       "Name": "Facet_tired"
     },
     {
+      "Id": "Trail_Facet_tired",
+      "GroupId": "",
+      "Name": "Trail_Facet_tired"
+    },
+    {
       "Id": "Dust_blue",
       "GroupId": "",
       "Name": "Dust_blue"
+    },
+    {
+      "Id": "Trail_Dust_blue",
+      "GroupId": "",
+      "Name": "Trail_Dust_blue"
     },
     {
       "Id": "Facet_blue",
@@ -247,14 +337,29 @@
       "Name": "Facet_blue"
     },
     {
+      "Id": "Trail_Facet_blue",
+      "GroupId": "",
+      "Name": "Trail_Facet_blue"
+    },
+    {
       "Id": "Dust_jealousy",
       "GroupId": "",
       "Name": "Dust_jealousy"
     },
     {
+      "Id": "Trail_Dust_jealousy",
+      "GroupId": "",
+      "Name": "Trail_Dust_jealousy"
+    },
+    {
       "Id": "Facet_jealousy",
       "GroupId": "",
       "Name": "Facet_jealousy"
+    },
+    {
+      "Id": "Trail_Facet_jealousy",
+      "GroupId": "",
+      "Name": "Trail_Facet_jealousy"
     },
     {
       "Id": "Burst_crisis",

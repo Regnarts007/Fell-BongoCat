@@ -1,187 +1,187 @@
 {
   "Type": "Live2D Expression",
-  "FadeInTime": 0.24,
-  "FadeOutTime": 0.23,
+  "FadeInTime": 0.46,
+  "FadeOutTime": 0.48,
   "Parameters": [
     {
       "Id": "Fell_love",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_anger",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_confidence",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_worry",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_joy",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_fear",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_doubt",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_tired",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_blue",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_jealousy",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_dissociate",
       "Value": 1,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_hate",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_malice",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_city",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Fell_crisis",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Dust_love",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Facet_love",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Dust_anger",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Facet_anger",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Dust_confidence",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Facet_confidence",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Dust_worry",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Facet_worry",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Dust_joy",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Facet_joy",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Dust_fear",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Facet_fear",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Dust_doubt",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Facet_doubt",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Dust_tired",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Facet_tired",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Dust_blue",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Facet_blue",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Dust_jealousy",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Facet_jealousy",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     },
     {
       "Id": "Burst_crisis",
       "Value": 0,
-      "Blend": "Overwrite"
+      "Blend": "Add"
     }
   ]
 }
