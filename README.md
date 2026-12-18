@@ -4,7 +4,7 @@ BongoFell 是为 [BongoCat](https://github.com/vladelaina/BongoCat) 制作的非
 
 <img src="BongoFell/img/standard/resources/cover.png" alt="菲尔桌宠与键鼠" width="320">
 
-**[下载模型 v1.0.2](https://github.com/Regnarts007/Fell-BongoCat/releases/download/v1.0.2/BongoFell.zip)**　·　**[可选下载 · 多键显示工具（Windows x64）](https://github.com/Regnarts007/Fell-BongoCat/releases/download/v1.0.2/BongoFell-Keys.zip)**
+**[下载模型 v1.0.3](https://github.com/Regnarts007/Fell-BongoCat/releases/download/v1.0.3/BongoFell.zip)**　·　**[可选下载 · 多键显示工具 v1.0.3（Windows x64）](https://github.com/Regnarts007/Fell-BongoCat/releases/download/v1.0.3/BongoFell-Keys.zip)**
 
 模型可以单独使用。想让多个按住的键同时亮起，可以再下载多键工具。[版本记录](CHANGELOG.md) · [所有发行版](https://github.com/Regnarts007/Fell-BongoCat/releases)
 
@@ -16,14 +16,14 @@ BongoFell 是为 [BongoCat](https://github.com/vladelaina/BongoCat) 制作的非
 
 已在 Windows 版 BongoCat 1.14.0 验证。颈束动画由模型自身驱动。若修改 `config.json`，请保留动作名称所在的行内注释。
 
-**从 v1.0.1 升级**　新版模型修复了 C、V 键指尖下的白条。要保留已有按键绑定，可以退出桌宠和工具后，只用新版模型中 `img/standard/hand` 下的 `44.png` 和 `45.png` 替换原目录中的同名文件，再启动桌宠和工具。只更新工具不会改变旧模型的贴图。
+**从旧版升级**　v1.0.3 调整了脸型、头部姿态和键鼠角度，61 张按键高亮贴图也已更新。若要保留原有绑定，先退出 BongoCat 和多键工具，备份已导入的 BongoFell 文件夹，再用新版的整个 `img` 文件夹替换旧版 `img`，保留原有的 `config.json`。重新启动 BongoCat 后，再启动新版多键工具。
 
 ## 同时显示多个按键（可选）
 
 原生标准模式一次只亮一个键。多键工具会补画同时按住的键，松开哪个就熄灭哪个。共享同一键帽的按键会等到最后一个松开才熄灭。左手动作、表情和颈束仍由 BongoCat 控制。
 
-1. 在 Windows x64 上使用 BongoCat 默认存储位置，选用 **BongoFell** 或 **FellNative4** 的标准模式，只保留一个可见桌宠。工具需要 .NET Framework 4.8。
-2. 单独解压 [BongoFell-Keys.zip](https://github.com/Regnarts007/Fell-BongoCat/releases/download/v1.0.2/BongoFell-Keys.zip)，双击 `BongoFell-Keys.exe`，不用拖进模型列表。把鼠标移到系统托盘里的青色双键图标上，确认提示为「多键已启用」。
+1. 在 Windows x64 上使用 BongoCat 默认存储位置，选用 **BongoFell** 的标准模式，只保留一个可见桌宠。工具需要 .NET Framework 4.8，也兼容 BongoFell-A2 和 FellNative4。
+2. 单独解压 [BongoFell-Keys.zip](https://github.com/Regnarts007/Fell-BongoCat/releases/download/v1.0.3/BongoFell-Keys.zip)，双击 `BongoFell-Keys.exe`，不用拖进模型列表。连接成功后，屏幕上方会显示「多键显示已启用」，4 秒后自动关闭，也可点击关闭。若先启动工具，弹窗会提示正在等待桌宠，首次连接成功时再提示已启用。
 3. 按住 **D、F、J、K** 再按空格。先松空格，四个字母应继续亮着。双击托盘图标可暂停或恢复，右键可退出。更新工具前请先退出旧版。
 
 **截图或录屏**　高亮层允许鼠标穿透。只捕获 BongoCat 窗口可能漏掉多键高亮，建议捕获屏幕区域。若截图时桌宠消失，可临时关闭 BongoCat 的鼠标悬停隐藏功能。自动选窗与桌宠拖动冲突时，可以从桌宠外侧开始手动框选。

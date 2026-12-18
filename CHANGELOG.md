@@ -1,5 +1,11 @@
 # 版本记录
 
+## [v1.0.3](https://github.com/Regnarts007/Fell-BongoCat/releases/tag/v1.0.3) · 2026-12-18
+
+- 调正头部，重新绘制两侧下颌曲线，调整眼睛和嘴角的位置。保留原版肩线、衣襟和吊坠。
+- 减小桌沿、键盘、鼠标垫和鼠标的倾角，更新模型封面、鼠标点击效果和全部 61 张按键高亮贴图。
+- 多键显示工具新增启动弹窗，区分等待连接与已启用两种状态，兼容 BongoFell、BongoFell-A2 和 FellNative4。工具仍为可选的独立下载项。
+
 ## [v1.0.2](https://github.com/Regnarts007/Fell-BongoCat/releases/tag/v1.0.2) · 2026-12-18
 
 - 修复 C、V 键高亮时指尖下的白条，保留左手遮挡键帽的效果。
